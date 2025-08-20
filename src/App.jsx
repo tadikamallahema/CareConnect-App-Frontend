@@ -22,16 +22,23 @@ import RequestDonation from "./assets/components/RequestDonation.jsx";
 import RequestHistory from "./assets/components/RequestHistory.jsx";
 import ContactAdmin from "./assets/components/ContactAdmin.jsx";
 import ContactAdmin2 from "./assets/components/ContactAdmin2.jsx";
+import DonarSignUp from "./assets/components/DonarSignUp.jsx";
+import ViewDonors from "./assets/components/ViewDonors.jsx";
+import RequestDonation2 from "./assets/components/RequestDonation2.jsx";
+import DonationTable from "./assets/components/DonationTable.jsx";
+import DeleteDonor from "./assets/components/DeleteDonor.jsx";
 
 
 function App() {
   return (
     <Router>
       {/* <Navbar /> */}
+      
       <Routes>
         <Route path="/" element={<Home />} />  
         <Route path="/about" element={<AboutUs />} /> 
         <Route path="/donor-signin" element={<DonorSignIn />} />
+        <Route path="/donorsignup" element={<DonarSignUp/>}/>
         <Route path="/recipient-signin" element={<RecipientSignIn />} />
         <Route path="/admin-signin" element={<AdminSignIn />} />
         <Route path="/login" element={<Login />} />
@@ -50,6 +57,10 @@ function App() {
         <Route path="/requestdonation" element={<RequestDonation/>}/>
         <Route path="/contactadmin" element={<ContactAdmin/>}/>
         <Route path="/contactadmin2" element={<ContactAdmin2/>}/>
+         <Route path="/viewdonors" element={<ViewDonors/>}/> 
+         <Route path="/donation-request2" element={<RequestDonation2/>}/>
+         <Route path="/donationstable" element={<DonationTable/>}/>
+         <Route path="/deletedonor" element={<DeleteDonor/>}/>
       </Routes>
     </Router>
   );
